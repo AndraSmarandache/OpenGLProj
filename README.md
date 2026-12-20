@@ -2,6 +2,8 @@
 
 A real-time interactive 3D night scene built from scratch in Python using OpenGL. The project demonstrates a range of graphics programming techniques including dynamic lighting, projected shadows, procedural geometry, 3D asset loading, NPC pathfinding, collision detection, and a playable first-person character.
 
+[Run the scene](#getting-started) · [Controls](#controls)
+
 ---
 
 ## Screenshots
@@ -46,7 +48,7 @@ A real-time interactive 3D night scene built from scratch in Python using OpenGL
 |---|---|
 | Language | Python 3 |
 | Windowing & Input | GLFW (`glfw`) |
-| OpenGL Bindings | PyOpenGL + PyOpenGL-accelerate |
+| OpenGL Bindings | PyOpenGL |
 | Image Loading | Pillow, imageio (EXR/HDR via FreeImage) |
 | Mesh Loading | trimesh (GLB/glTF), custom OBJ/MTL parser |
 | Math | NumPy |
@@ -79,15 +81,15 @@ OpenGLProj/
 
 ### Prerequisites
 
-Python 3.9+ and a GPU driver supporting OpenGL 2.x.
+Python 3.9+, a desktop display, and an OpenGL context that supports fixed-function rendering (OpenGL 2.1 or a compatibility profile).
 
 ### Install dependencies
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
-> **Note:** HDR skybox support requires the FreeImage plugin for imageio. If unavailable, a JPG skybox fallback is used automatically.
+The application uses a JPG skybox if the optional FreeImage plugin cannot load the HDR texture.
 
 ### Run
 
