@@ -1,0 +1,2 @@
+# Keep Maya scene assets out of GitHub's language statistics.
+assets/**/*.ma -linguist-detectable
